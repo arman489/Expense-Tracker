@@ -17,7 +17,9 @@ const app = express();
 app.use(express.json());
 
 // Enable CORS
-app.use(cors());
+app.use(cors({
+    origin:"https://expense-tracker-eight-red-13.vercel.app"
+}));
 
 // Set security headers
 app.use(helmet());
