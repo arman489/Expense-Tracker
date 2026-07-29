@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-    baseURL: 'http://localhost:5000/api',
+    baseURL: 'https://expense-tracker-dfhw.onrender.com/api',
 });
 
 // Add a request interceptor to include the auth token in all requests
